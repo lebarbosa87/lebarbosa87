@@ -1,6 +1,6 @@
 ## Olá, Eu sou o Leandro Barbosa 👋
 
-<h3 align="center">Analista de Dados e Estudante Full Stack</h3>
+<h3 align="center">Já fui Analista de Dados e hoje sou Agilista e Estudante Full Stack</h3>
 
 <h3 align="left">Linguagens e Ferramentas:</h3>
 <p align="left"> 
