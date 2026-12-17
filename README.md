@@ -1,5 +1,5 @@
 <h1 align="center">Olá, eu sou o Leandro Barbosa</h1>
-<h3 align="center">Analista de Qualidade de Software (QA)</h3>
+
 <p align="justify">
 Sou Scrum Master e QA na Youx Group e estudante de Análise e Desenvolvimento de Sistemas. Trabalho na área de tecnologia desde 2015 e na gestão de times desde 2021. Já atuei como Analista de Dados, Analista de Garantia de Qualidade de Software e Agile Coach.
 </p>
