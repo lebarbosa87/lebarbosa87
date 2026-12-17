@@ -1,6 +1,9 @@
 ## Olá, Eu sou o Leandro Barbosa 👋
 
-<h3 align="center">Já fui Analista de Dados e hoje sou Agilista e Estudante Full Stack</h3>
+<h3 align="center">Sou Scrum Master e QA na Youx Group e estudante de Análise e Desenvolvimento de Sistemas.
+Trabalho na área de tecnologia desde 2015 e Desde 2021 na gestão de times, já atuei como Analista de Dados, Analista de Garantia de Qualidade de Software e Agile Coach. Trabalho com metrologia ágeis garantindo a entrega de Software mantendo a qualidade do código e funcionalidade. 
+Meu conhecimento é em Cypress, Robot, JMeter, SQL, PY, JS, além de ser especialista em Ferramentas de gerenciamento de projetos (Jira e Azure) e Scrum, Kanban e Power BI.
+Hoje busco uma vaga de Analista de Qualidade.</h3>
 
 <h3 align="left">Linguagens e Ferramentas:</h3>
 <p align="left"> 
