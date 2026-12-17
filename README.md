@@ -28,7 +28,7 @@ Trabalho com metodologias ágeis, garantindo a entrega de software com qualidade
 <p align="left"><b>Metodologias ágeis</b></p>
 <p align="left">
 <a href="https://www.scrum.org/" target="_blank"><img src="https://scrumorg-website-prod.s3.amazonaws.com/drupal/inline-images/2022-09/asset_44psmi_0.png" alt="Scrum" title="Scrum" width="40" height="40"/></a>
-<a href="https://kanbanize.com/kanban-resources/getting-started/what-is-kanban" target="_blank"><img src="https://br.k21.global/wp-content/uploads/2021/09/kanban-management-professional-kmpii.png" alt="Kanban" title="Kanban" width="40" height="40"/></a>
+<a href="https://kanban.university/kanban-development-path/ksi/" target="_blank"><img src="COLE_AQUI_O_LINK_DA_IMAGEM_KSI" alt="Kanban Systems Improvement (KSI)" title="Kanban Systems Improvement (KSI)" width="40" height="40"/></a>
 </p>
 <h3 align="left">Conecte comigo:</h3>
 <p align="left">
