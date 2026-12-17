@@ -8,7 +8,7 @@ Trabalho com metodologias ágeis, garantindo a entrega de software com qualidade
 </p>
 <h3 align="left">Linguagens e Ferramentas:</h3>
 <p align="left"><b>Testes e automação</b></p>
-Cypress | Robot | JMeter
+Cypress | Robot | JMeter | Insomnia
 <p></p>
 <p align="left"><b>Linguagens</b></p>
 Python | JavaScript | SQL
